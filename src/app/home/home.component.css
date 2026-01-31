@@ -1,0 +1,74 @@
+.title {
+    color: #dd0031;
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: #666;
+    font-weight: 400;
+}
+
+h3 {
+    color: #1976d2; 
+    margin-top: 2rem;
+    border-left: 4px solid #1976d2;
+    padding-left: 10px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    background: #f8f9fa;
+    margin-bottom: 10px;
+    padding: 12px 15px;
+    border-radius: 6px;
+    border: 1px solid #e9ecef;
+    transition: transform 0.2s;
+}
+
+ul li:hover {
+    transform: translateX(5px);
+    border-color: #1976d2;
+}
+
+code {
+    background-color: #eef1f4;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: 'Courier New', Courier, monospace;
+    color: #c7254e;
+    font-weight: bold;
+}
+
+.resource-link {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 1rem;
+    padding: 15px;
+    background: #f0f7ff;
+    border-radius: 8px;
+}
+
+.resource-link a {
+    text-decoration: none;
+    color: #1976d2;
+    font-weight: bold;
+}
+
+.resource-link a:hover {
+    text-decoration: underline;
+}
+
+.fa-github {
+    transition: color 0.3s;
+}
+
+.fa-github:hover {
+    color: #24292e !important;
+}
